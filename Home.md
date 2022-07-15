@@ -1,1 +1,1 @@
-# Scav Karma Expanded Wiki
+# Table of Contents
