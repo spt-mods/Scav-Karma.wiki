@@ -24,7 +24,7 @@ Scabbard | 90
 
 Equipment Type | Item Name
 -- | --
-FaceCover | Pestily plague mask,GP-7
+FaceCover | Pestily plague mask, GP-7
 Armor Vest | MF-UNTAR, BNTI Gzhel-K, BNTI Kirasa-N, 6B13, NFM THOR
 Tactical Vest | Crye Precision AVS, BlackRock, ANA Tactical Alpha, WARTECH MK3 TV-104, 6B5-15 Zh-86 Uley, Belt-A + Belt-B, Azimut SS "Zhuk"
 Backpack | Flyye MBSS, Scav backpack, Pilgrim, Hazard 4 Pillbox
