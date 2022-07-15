@@ -1,4 +1,4 @@
-## Equipment Chances
+### Equipment Chances
 Equipment Type | Chance of Spawning with in %
 -- | --
 Headwear | 48
@@ -14,7 +14,7 @@ Second Primary Weapon | 0
 Holster | 0
 Scabbard | 91
 
-## Modification Chances
+### Modification Chances
 More modifications are affected but here are the most important ones.
 
 Mod Type | Chance of spawning with in %
@@ -24,7 +24,7 @@ Stock | 46
 Foregrip | 0
 Muzzel | 31
 
-## Added Equipment
+### Added Equipment
 Equipment Type | Item Name
 -- | --
 Headwear |  
@@ -41,7 +41,7 @@ Holster |  
 Scabbard |  
 <html><body>
 
-## Removed Equipment
+### Removed Equipment
 Equipment Type | Item Name
 -- | --
 Headwear |  
@@ -57,7 +57,7 @@ Second Primary Weapon |  
 Holster |  
 Scabbard |  
 
-## Item Minimum and Maximum
+### Item Minimum and Maximum
 Item Type | Minimum amount of spawning with | Maximum amount of spawning with
 -- | -- | --
 Special Items | 0 | 0
